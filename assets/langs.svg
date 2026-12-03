@@ -18,23 +18,23 @@
 <text class="title" x="25" y="36">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="52" rx="4" width="370" height="8"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="52" width="165.61" height="8" fill="#e34c26"/>
-<rect x="190.61" y="52" width="145.13" height="8" fill="#3178c6"/>
-<rect x="335.74" y="52" width="27.84" height="8" fill="#b07219"/>
-<rect x="363.57" y="52" width="14.20" height="8" fill="#f1e05a"/>
-<rect x="377.77" y="52" width="12.90" height="8" fill="#663399"/>
-<rect x="390.67" y="52" width="4.33" height="8" fill="#74283c"/>
+<rect x="25.00" y="52" width="225.13" height="8" fill="#f1e05a"/>
+<rect x="250.13" y="52" width="63.32" height="8" fill="#e34c26"/>
+<rect x="313.45" y="52" width="55.42" height="8" fill="#3178c6"/>
+<rect x="368.86" y="52" width="10.63" height="8" fill="#b07219"/>
+<rect x="379.49" y="52" width="9.52" height="8" fill="#89e051"/>
+<rect x="389.01" y="52" width="5.99" height="8" fill="#5686a5"/>
 </g>
-<circle cx="30" cy="83" r="5" fill="#e34c26"/>
-<text class="label" x="42" y="88">HTML <tspan class="hint">44.8%</tspan></text>
-<circle cx="220" cy="83" r="5" fill="#3178c6"/>
-<text class="label" x="232" y="88">TypeScript <tspan class="hint">39.2%</tspan></text>
-<circle cx="30" cy="109" r="5" fill="#b07219"/>
-<text class="label" x="42" y="114">Java <tspan class="hint">7.5%</tspan></text>
-<circle cx="220" cy="109" r="5" fill="#f1e05a"/>
-<text class="label" x="232" y="114">JavaScript <tspan class="hint">3.8%</tspan></text>
-<circle cx="30" cy="135" r="5" fill="#663399"/>
-<text class="label" x="42" y="140">CSS <tspan class="hint">3.5%</tspan></text>
-<circle cx="220" cy="135" r="5" fill="#74283c"/>
-<text class="label" x="232" y="140">Prolog <tspan class="hint">1.2%</tspan></text>
+<circle cx="30" cy="83" r="5" fill="#f1e05a"/>
+<text class="label" x="42" y="88">JavaScript <tspan class="hint">60.8%</tspan></text>
+<circle cx="220" cy="83" r="5" fill="#e34c26"/>
+<text class="label" x="232" y="88">HTML <tspan class="hint">17.1%</tspan></text>
+<circle cx="30" cy="109" r="5" fill="#3178c6"/>
+<text class="label" x="42" y="114">TypeScript <tspan class="hint">15.0%</tspan></text>
+<circle cx="220" cy="109" r="5" fill="#b07219"/>
+<text class="label" x="232" y="114">Java <tspan class="hint">2.9%</tspan></text>
+<circle cx="30" cy="135" r="5" fill="#89e051"/>
+<text class="label" x="42" y="140">Shell <tspan class="hint">2.6%</tspan></text>
+<circle cx="220" cy="135" r="5" fill="#5686a5"/>
+<text class="label" x="232" y="140">GLSL <tspan class="hint">1.6%</tspan></text>
 </svg>
